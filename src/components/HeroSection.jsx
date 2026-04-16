@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Button from "./Button";
 import ParticleBackground from "./ParticleBackground";
-
+   
 export default function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">

@@ -1,5 +1,5 @@
 import Particles from "@tsparticles/react";
-
+  
 export default function ParticleBackground() {
   return (
     <Particles

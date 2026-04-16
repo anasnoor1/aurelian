@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useCallback } from "react";
-
+  
 const CartContext = createContext(null);
 
 export function CartProvider({ children }) {
@@ -45,7 +45,7 @@ export function CartProvider({ children }) {
     },
     [removeItem]
   );
-
+  
   const clearCart = useCallback(() => setItems([]), []);
 
   const totalItems = items.reduce((sum, i) => sum + i.quantity, 0);
@@ -74,7 +74,7 @@ export function CartProvider({ children }) {
     </CartContext.Provider>
   );
 }
-
+  
 export function useCart() {
   const ctx = useContext(CartContext);
   if (!ctx) throw new Error("useCart must be used within CartProvider");

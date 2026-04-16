@@ -13,7 +13,7 @@ export default function CartDrawer() {
     totalItems,
     totalPrice,
   } = useCart();
-
+  
   return (
     <AnimatePresence>
       {isOpen && (

@@ -8,8 +8,8 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { toggleCart, totalItems } = useCart();
   const links = ["New Arrivals", "Collections", "Men", "Women", "Sale"];
-
-  return (
+   
+  return ( 
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}

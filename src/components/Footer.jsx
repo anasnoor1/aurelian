@@ -6,7 +6,7 @@ export default function Footer() {
     { title: "Help", links: ["Shipping", "Returns", "Size Guide", "Contact"] },
     { title: "About", links: ["Our Story", "Sustainability", "Careers", "Press"] },
   ];
-
+  
   return (
     <footer className="border-t border-gold-subtle bg-surface">
       <div className="max-w-7xl mx-auto px-4 py-16 lg:py-20">

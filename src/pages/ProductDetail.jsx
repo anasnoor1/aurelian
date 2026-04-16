@@ -5,14 +5,14 @@ import { ArrowLeft, ShoppingBag, Heart, Check, Star } from "lucide-react";
 import { getProductById, products } from "../data/products";
 import { useCart } from "../context/CartContext";
 import Button from "../components/Button";
-
+  
 export default function ProductDetail() {
   const { productId } = useParams();
   const product = getProductById(productId);
   const { addItem } = useCart();
   const [selectedSize, setSelectedSize] = useState(null);
   const [added, setAdded] = useState(false);
-
+   
   if (!product) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-background pt-20">
@@ -30,7 +30,7 @@ export default function ProductDetail() {
       </div>
     );
   }
-
+  
   const handleAddToCart = () => {
     const size = selectedSize || product.sizes[0];
     addItem(product, size);
